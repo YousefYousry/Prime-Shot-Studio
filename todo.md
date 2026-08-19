@@ -487,3 +487,9 @@
 - [x] Check whether a Figma integration is available for direct file creation: no Figma connector is configured for this session.
 - [x] Develop a concise visual case-study narrative based on the completed Prime Shot Studio portfolio.
 - [x] Create an editable SVG case-study board for direct Figma import and provide the import path.
+
+## Image-led Figma case-study refinement
+
+- [x] Recompose the case study as a site-like, image-first editorial experience using the live portfolio’s visual rhythm.
+- [x] Increase the prominence and variety of the approved hero and gallery photography across the Figma-import SVG.
+- [x] Verify the revised SVG in a browser, package it for Figma, and deliver the replacement file.
