@@ -493,3 +493,9 @@
 - [x] Recompose the case study as a site-like, image-first editorial experience using the live portfolio’s visual rhythm.
 - [x] Increase the prominence and variety of the approved hero and gallery photography across the Figma-import SVG.
 - [x] Verify the revised SVG in a browser, package it for Figma, and deliver the replacement file.
+
+## Figma case-study screen set
+
+- [x] Split the site-style case study into separate image-led Figma screens.
+- [x] Package the individual SVG screens in a clearly ordered ZIP file with an import guide.
+- [x] Verify the first and last screens render correctly and deliver the screen set.
