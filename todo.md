@@ -481,3 +481,9 @@
 
 - [x] Remove the recently added spotlight wrapper from brand logo and gallery cards.
 - [x] Verify the approved animation system remains intact, then synchronize the rollback to GitHub/Vercel.
+
+## Prime Shot Studio case study for Figma
+
+- [x] Check whether a Figma integration is available for direct file creation: no Figma connector is configured for this session.
+- [x] Develop a concise visual case-study narrative based on the completed Prime Shot Studio portfolio.
+- [x] Create an editable SVG case-study board for direct Figma import and provide the import path.
