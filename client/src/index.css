@@ -400,6 +400,11 @@ h2 em { color: #9aa97b; font-style: italic; font-weight: 400; }
 .category-video-editing .simple-gallery-grid .gallery-image:first-child { grid-column: span 1; grid-row: auto; }
 .category-video-editing .simple-gallery-grid .gallery-image img { aspect-ratio: 9 / 16; }
 .simple-gallery-empty { border-top: 1px solid #292929; color: #a5a39c; font-size: 14px; line-height: 1.65; margin-top: 30px; padding: 70px 0; }
+.video-viewer { align-items: center; background: rgba(6, 7, 6, .94); display: flex; inset: 0; justify-content: center; padding: 32px; position: fixed; z-index: 50; }
+.video-viewer-panel { background: #11120f; border: 1px solid #3f4c2e; box-shadow: 0 24px 90px rgba(0,0,0,.48); max-height: 92vh; max-width: 760px; padding: 54px 18px 18px; position: relative; width: min(100%, 760px); }
+.video-viewer-panel iframe { aspect-ratio: 9 / 16; background: #050605; border: 0; display: block; height: min(78vh, 700px); margin: 0 auto; max-width: 100%; width: min(100%, 394px); }
+.video-viewer-close { align-items: center; background: transparent; border: 0; color: #f2f0ea; display: flex; font-family: 'DM Mono', monospace; font-size: 9px; gap: 10px; letter-spacing: .12em; padding: 8px 0; position: absolute; right: 18px; text-transform: uppercase; top: 14px; }
+.video-viewer-close span { color: #a8b77e; font-family: Arial, sans-serif; font-size: 22px; font-weight: 300; line-height: .7; }
 .simple-gallery-empty p { margin: 0; max-width: 300px; }
 .simple-gallery-page .archive-row { margin-top: 76px; }
 .gallery-index-page { min-height: 100svh; padding-top: 150px; }
@@ -428,6 +433,9 @@ h2 em { color: #9aa97b; font-style: italic; font-weight: 400; }
 .gallery-index-page .archive-row { margin-top: 76px; }
 .home-gallery-card-grid { margin-top: 72px; }
 @media (max-width: 760px) {
+  .video-viewer { padding: 14px; }
+  .video-viewer-panel { padding: 52px 10px 10px; }
+  .video-viewer-panel iframe { height: min(78vh, 680px); }
   .simple-gallery-page { padding-top: 112px; }
   .simple-gallery-page .gallery-intro { margin-top: 55px; }
   .simple-category-nav { gap: 22px; margin: 58px 0 22px; }

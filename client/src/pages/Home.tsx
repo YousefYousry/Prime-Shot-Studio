@@ -20,9 +20,13 @@ const clientBrands = [
 
 export default function Home() {
   useEffect(() => {
-    if (window.location.hash === "#work") {
-      requestAnimationFrame(() => document.getElementById("work")?.scrollIntoView({ block: "start" }));
-    }
+    const hash = window.location.hash.replace("#", "");
+    if (!hash) return;
+    const scrollToHash = () => document.getElementById(hash)?.scrollIntoView({ block: "start", behavior: "instant" });
+    requestAnimationFrame(() => {
+      scrollToHash();
+      window.setTimeout(scrollToHash, 300);
+    });
   }, []);
 
   return (

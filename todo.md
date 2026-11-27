@@ -507,3 +507,11 @@
 - [x] Add an intentional empty archive state until video-editing work is supplied.
 - [ ] Add finished video projects when the user uploads or links the assets.
 - [x] Verify desktop/mobile layouts, type checks, production build, and save a checkpoint.
+
+
+## In-site video playback and Contact navigation
+
+- [x] Open Drive-hosted videos inside an in-site portrait player modal instead of navigating away.
+- [x] Route Start a project to the homepage Contact section from gallery pages.
+- [x] Add delayed hash scrolling so late-loading homepage imagery does not interrupt section navigation.
+- [x] Verify the player modal and Contact destination interactively.

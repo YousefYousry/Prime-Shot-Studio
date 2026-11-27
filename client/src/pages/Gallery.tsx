@@ -3,7 +3,7 @@ import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { Link, useRoute } from "wouter";
 import PortfolioHeader from "@/components/PortfolioHeader";
 import { galleryCategories, getGalleryCategory } from "@/data/gallery";
-import { useLayoutEffect, useMemo } from "react";
+import { useEffect, useLayoutEffect, useMemo, useState } from "react";
 import AnimatedHeadline from "@/components/AnimatedHeadline";
 import StaggerReveal from "@/components/StaggerReveal";
 
@@ -11,6 +11,18 @@ export default function GalleryPage() {
   const [, params] = useRoute("/gallery/:slug");
   const category = getGalleryCategory(params?.slug ?? "");
   const randomizedImages = useMemo(() => category ? [...category.images].sort(() => Math.random() - 0.5) : [], [category]);
+  const [activeVideo, setActiveVideo] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!activeVideo) return;
+    const onKeyDown = (event: KeyboardEvent) => { if (event.key === "Escape") setActiveVideo(null); };
+    document.addEventListener("keydown", onKeyDown);
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKeyDown);
+      document.body.style.overflow = "";
+    };
+  }, [activeVideo]);
 
   useLayoutEffect(() => {
     window.scrollTo({ top: 0, left: 0, behavior: "instant" });
@@ -39,12 +51,20 @@ export default function GalleryPage() {
           {galleryCategories.map((item) => <Link className={item.slug === category.slug ? "active" : ""} href={`/gallery/${item.slug}`} key={item.slug}><small>{item.number}</small>{item.navLabel}</Link>)}
         </nav>
         {randomizedImages.length > 0 ? (
-          <StaggerReveal className="gallery-grid simple-gallery-grid">{randomizedImages.map((image, index) => <a className={`gallery-image gallery-${image.frame ?? "standard"} ${index === 0 ? "gallery-featured" : ""}`} href={image.href ?? image.src} target="_blank" rel="noreferrer" key={image.src}><img src={image.src} alt={image.alt} loading={index === 0 ? "eager" : "lazy"} fetchPriority={index === 0 ? "high" : "low"} decoding="async" /><span className="gallery-image-index" aria-hidden="true">Frame {String(index + 1).padStart(2, "0")}</span><span className="gallery-image-caption" aria-hidden="true"><small>{String(index + 1).padStart(2, "0")}</small><span>{image.mediaType === "video" ? "Watch edit" : "View frame"}</span><ArrowUpRight size={15} /></span></a>)}</StaggerReveal>
+          <StaggerReveal className="gallery-grid simple-gallery-grid">{randomizedImages.map((image, index) => <a className={`gallery-image gallery-${image.frame ?? "standard"} ${index === 0 ? "gallery-featured" : ""}`} href={image.href ?? image.src} target="_blank" rel="noreferrer" key={image.src} onClick={(event) => { if (image.mediaType === "video" && image.href) { event.preventDefault(); setActiveVideo(image.href); } }} aria-label={image.mediaType === "video" ? `Play ${image.alt} on this page` : `View ${image.alt}`}><img src={image.src} alt={image.alt} loading={index === 0 ? "eager" : "lazy"} fetchPriority={index === 0 ? "high" : "low"} decoding="async" /><span className="gallery-image-index" aria-hidden="true">Frame {String(index + 1).padStart(2, "0")}</span><span className="gallery-image-caption" aria-hidden="true"><small>{String(index + 1).padStart(2, "0")}</small><span>{image.mediaType === "video" ? "Watch edit" : "View frame"}</span><ArrowUpRight size={15} /></span></a>)}</StaggerReveal>
         ) : (
           <div className="simple-gallery-empty" role="status"><p>This archive is being assembled now. Video editing projects will appear here soon.</p></div>
         )}
         <div className="archive-row"><Link href="/#work"><ArrowLeft size={15} /> Back to selected work</Link><Link href="/#contact">Start a project <ArrowUpRight size={15} /></Link></div>
       </section>
+      {activeVideo ? (
+        <div className="video-viewer" role="dialog" aria-modal="true" aria-label="Video player" onMouseDown={(event) => { if (event.target === event.currentTarget) setActiveVideo(null); }}>
+          <div className="video-viewer-panel">
+            <button type="button" className="video-viewer-close" onClick={() => setActiveVideo(null)} aria-label="Close video player">Close <span aria-hidden="true">×</span></button>
+            <iframe src={activeVideo} title="Prime Shot video edit" allow="autoplay; fullscreen; picture-in-picture" allowFullScreen />
+          </div>
+        </div>
+      ) : null}
     </main>
   );
 }
