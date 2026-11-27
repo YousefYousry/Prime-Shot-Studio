@@ -396,6 +396,9 @@ h2 em { color: #9aa97b; font-style: italic; font-weight: 400; }
 .category-social-media-designs .simple-gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .category-social-media-designs .simple-gallery-grid .gallery-image:first-child { grid-column: span 2; grid-row: auto; }
 .category-social-media-designs .simple-gallery-grid .gallery-image:first-child img { aspect-ratio: 8 / 5; }
+.category-video-editing .simple-gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.category-video-editing .simple-gallery-grid .gallery-image:first-child { grid-column: span 2; grid-row: auto; }
+.category-video-editing .simple-gallery-grid .gallery-image img { aspect-ratio: 16 / 9; }
 .simple-gallery-empty { border-top: 1px solid #292929; color: #a5a39c; font-size: 14px; line-height: 1.65; margin-top: 30px; padding: 70px 0; }
 .simple-gallery-empty p { margin: 0; max-width: 300px; }
 .simple-gallery-page .archive-row { margin-top: 76px; }
@@ -431,6 +434,9 @@ h2 em { color: #9aa97b; font-style: italic; font-weight: 400; }
   .simple-gallery-grid, .category-social-media-designs .simple-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .simple-gallery-grid .gallery-image:first-child, .category-social-media-designs .simple-gallery-grid .gallery-image:first-child { grid-column: span 2; grid-row: auto; }
   .simple-gallery-grid .gallery-image:first-child img, .category-social-media-designs .simple-gallery-grid .gallery-image:first-child img { aspect-ratio: 4 / 5; }
+  .category-video-editing .simple-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .category-video-editing .simple-gallery-grid .gallery-image:first-child { grid-column: span 2; grid-row: auto; }
+  .category-video-editing .simple-gallery-grid .gallery-image img { aspect-ratio: 16 / 9; }
   .category-behind-the-scenes .simple-gallery-grid .gallery-image.gallery-portrait img { aspect-ratio: 3 / 4; }
   .category-behind-the-scenes .simple-gallery-grid .gallery-image.gallery-portrait-tall img { aspect-ratio: 9 / 16; }
   .category-behind-the-scenes .simple-gallery-grid .gallery-image.gallery-landscape { grid-column: span 2; grid-row: auto; }

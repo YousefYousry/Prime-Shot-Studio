@@ -6,6 +6,8 @@ export type GalleryImage = {
   src: string;
   alt: string;
   frame?: "portrait" | "portrait-tall" | "landscape";
+  href?: string;
+  mediaType?: "image" | "video";
 };
 
 export type GalleryCategory = {
@@ -82,7 +84,14 @@ export const galleryCategories: GalleryCategory[] = [
     note: "Cuts / color / motion finishing / campaign films",
     description: "A new moving-image archive for campaign films, social edits, rhythm-led cuts, and the final polish that turns footage into a point of view.",
     coverImage: { src: "/assets/covers/prime-shot-video-editing-cover.webp", alt: "Cinematic video editing workstation in Olive Noir studio lighting" },
-    images: [],
+    images: [
+      { src: "https://drive.google.com/thumbnail?id=1SlgxLlXn7d0FPo04_TyUowVObGLKwgMi&sz=w1600", href: "https://drive.google.com/file/d/1SlgxLlXn7d0FPo04_TyUowVObGLKwgMi/preview", alt: "Prime Shot video edit 04", mediaType: "video", frame: "landscape" },
+      { src: "https://drive.google.com/thumbnail?id=1aK1Ch3iSjzX96zZ5tJmhEeELrRk_oLxy&sz=w1600", href: "https://drive.google.com/file/d/1aK1Ch3iSjzX96zZ5tJmhEeELrRk_oLxy/preview", alt: "Prime Shot video edit 08", mediaType: "video", frame: "landscape" },
+      { src: "https://drive.google.com/thumbnail?id=1os4DM6T6h5W909ISLywYbgezL4KN8CXm&sz=w1600", href: "https://drive.google.com/file/d/1os4DM6T6h5W909ISLywYbgezL4KN8CXm/preview", alt: "Prime Shot video edit 14", mediaType: "video", frame: "landscape" },
+      { src: "https://drive.google.com/thumbnail?id=1m-NNU_R99m1isL2NIxDWS4cXnbZT4gsX&sz=w1600", href: "https://drive.google.com/file/d/1m-NNU_R99m1isL2NIxDWS4cXnbZT4gsX/preview", alt: "Genoa video edit 05", mediaType: "video", frame: "landscape" },
+      { src: "https://drive.google.com/thumbnail?id=1p3Hh2HxkV4qp-t_O8-474KJcLxmwGZCA&sz=w1600", href: "https://drive.google.com/file/d/1p3Hh2HxkV4qp-t_O8-474KJcLxmwGZCA/preview", alt: "Genoa video edit 07", mediaType: "video", frame: "landscape" },
+      { src: "https://drive.google.com/thumbnail?id=1akx3zJToTGu6sToyer9412ZSlGPhZzMB&sz=w1600", href: "https://drive.google.com/file/d/1akx3zJToTGu6sToyer9412ZSlGPhZzMB/preview", alt: "Genoa video edit 08", mediaType: "video", frame: "landscape" },
+    ],
   },
 ];
 
