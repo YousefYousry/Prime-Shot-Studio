@@ -10,7 +10,7 @@ export type GalleryImage = {
 
 export type GalleryCategory = {
   number: string;
-  slug: "behind-the-scenes" | "model-shots" | "social-media-designs";
+  slug: "behind-the-scenes" | "model-shots" | "social-media-designs" | "video-editing";
   navLabel: string;
   titleMain: string;
   titleAccent: string;
@@ -72,6 +72,17 @@ export const galleryCategories: GalleryCategory[] = [
       { src: "/assets/social/crown-wax-polish-campaign.webp", alt: "Crown wax shoe-polish social media campaign" },
       { src: "/assets/social/crown-self-shining-sponges-campaign.webp", alt: "Crown self-shining sponges social media campaign" },
     ],
+  },
+  {
+    number: "04",
+    slug: "video-editing",
+    navLabel: "Video Editing",
+    titleMain: "Video",
+    titleAccent: "editing.",
+    note: "Cuts / color / motion finishing / campaign films",
+    description: "A new moving-image archive for campaign films, social edits, rhythm-led cuts, and the final polish that turns footage into a point of view.",
+    coverImage: { src: "/assets/covers/prime-shot-video-editing-cover.webp", alt: "Cinematic video editing workstation in Olive Noir studio lighting" },
+    images: [],
   },
 ];
 

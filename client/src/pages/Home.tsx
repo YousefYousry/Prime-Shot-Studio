@@ -64,7 +64,7 @@ export default function Home() {
 
       <section id="work" className="work-section section-pad gallery-section" aria-labelledby="gallery-title">
         <div className="section-label"><span>03</span><span>Selected work</span></div>
-        <div className="gallery-intro"><AnimatedHeadline id="gallery-title" delay={40}>The<br /><em>gallery.</em></AnimatedHeadline><p>Three focused archives for process, campaign photography, and social-first design.</p></div>
+        <div className="gallery-intro"><AnimatedHeadline id="gallery-title" delay={40}>The<br /><em>gallery.</em></AnimatedHeadline><p>Four focused archives for process, campaign photography, social-first design, and moving image.</p></div>
         <StaggerReveal className="category-card-grid home-gallery-card-grid">
           {galleryCategories.map((category) => (
             <Link className="category-card" href={`/gallery/${category.slug}`} key={category.slug}>

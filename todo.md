@@ -499,3 +499,11 @@
 - [x] Split the site-style case study into separate image-led Figma screens.
 - [x] Package the individual SVG screens in a clearly ordered ZIP file with an import guide.
 - [x] Verify the first and last screens render correctly and deliver the screen set.
+
+
+## Video Editing category
+
+- [x] Add Video Editing as the fourth gallery category with its own Olive Noir cover, title, description, and route.
+- [x] Add an intentional empty archive state until video-editing work is supplied.
+- [ ] Add finished video projects when the user uploads or links the assets.
+- [x] Verify desktop/mobile layouts, type checks, production build, and save a checkpoint.
