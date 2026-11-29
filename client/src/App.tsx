@@ -1,4 +1,4 @@
-/* Style direction: Signal Green Editorial — Source Midnight canvas, Neural Steel structure, and image-led navigation. */
+/* Style direction: Signal Green Editorial — cinematic dark canvas, Neural Steel structure, and image-led navigation. */
 import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
 import { lazy, Suspense, useEffect } from "react";
