@@ -1,5 +1,5 @@
 /* Style direction: Olive Noir Editorial — retain the original simple Selected Work section while using restrained text links to lead into the three standalone visual stories. */
-/* Signal Green Editorial: preserve the cinematic dark canvas, Neural Steel structure, and Signal Green accents. */
+/* Olive Noir Editorial: preserve the cinematic near-black canvas, warm type, and restrained olive accents. */
 import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 import { Link } from "wouter";
 import { useEffect } from "react";

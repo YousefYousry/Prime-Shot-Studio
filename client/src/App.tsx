@@ -1,4 +1,4 @@
-/* Style direction: Signal Green Editorial — cinematic dark canvas, Neural Steel structure, and image-led navigation. */
+/* Style direction: Olive Noir Editorial — cinematic dark canvas, restrained olive signal color, and image-led navigation. */
 import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
 import { lazy, Suspense, useEffect } from "react";
