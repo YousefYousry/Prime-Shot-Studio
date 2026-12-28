@@ -148,6 +148,9 @@ h2 em { color: #9aa97b; font-style: italic; font-weight: 400; }
 .brands-section { background: #11120f; color: #f2f0ea; }
 .brands-section .section-label { border-color: #34372d; color: #a8b77e; }
 .brands-section .section-label span:last-child { color: #b9b8b0; }
+/* Tighten the gap between the brand marquee and Selected Work */
+.brands-section.section-pad { padding-bottom: clamp(40px, 4vw, 64px); }
+.brands-section + .work-section { padding-top: clamp(40px, 4vw, 64px); }
 .brands-head { align-items: end; display: grid; gap: 10vw; grid-template-columns: minmax(0, 1.2fr) minmax(220px, .8fr); margin-top: 90px; }
 .brands-head h2 { max-width: 760px; text-wrap: balance; }
 .brands-head h2 em { color: #a8b77e; }
