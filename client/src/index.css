@@ -468,3 +468,7 @@ h2 em { color: #9aa97b; font-style: italic; font-weight: 400; }
   .gallery-index-page .archive-row { margin-top: 52px; }
   .home-gallery-card-grid { margin-top: 54px; }
 }
+
+button.gallery-image { border: 0; cursor: pointer; padding: 0; text-align: left; width: 100%; }
+.image-viewer-panel { max-width: 94vw; width: auto; }
+.image-viewer-panel img { display: block; margin: 0 auto; max-height: calc(92vh - 90px); max-width: 100%; min-width: 220px; object-fit: contain; }
