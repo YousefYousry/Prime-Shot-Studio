@@ -53,8 +53,9 @@ export const galleryCategories: GalleryCategory[] = [
     note: "Studio portraits / campaign frames / fashion studies",
     description: "Portrait-led campaign work shaped by light, gesture, casting, and a clear point of view.",
     coverImage: { src: "/assets/covers/prime-shot-model-shots-cover-olive-noir.webp", alt: "Genoa model portrait in Prime Shot Olive Noir editorial styling" },
-   images: [
-      ["32ka.webp", "Studio model detail of black glasses"],["59ka.webp", "Studio model detail of black glasses"],["45ka.webp", "Studio model detail of black glasses"],["43ka.webp", "Studio model detail of black glasses"],["1V.webp", "Studio model detail of beige trousers and black shoes"], ["2V.webp", "Studio model in a black leather jacket and beige trousers"], ["3V.webp", "Seated studio model in a burgundy shirt"], ["20.2.png", "Genoa model campaign frame"], ["19.2.png", "Genoa model campaign frame"], ["18.1.png", "Genoa model campaign frame"], ["11.1.png", "Genoa model campaign frame"], ["10.1.png", "Genoa model campaign frame"], ["10-heda-model.png", "Heda model studio portrait"], ["5.5.png", "Genoa model campaign frame"], ["4.4.png", "Genoa model campaign frame"], ["3.3.png", "Genoa model campaign frame"], ["2.4.png", "Genoa model campaign frame"], ["8.1.png", "Genoa model campaign frame"], ["7.png", "Weekend Club model campaign design"], ].map(([file, alt]) => ({ src: galleryAssetSrc(file), alt })),
+    images: [
+      ["1V.webp", "Studio model detail of beige trousers and black shoes"], ["2V.webp", "Studio model in a black leather jacket and beige trousers"], ["3V.webp", "Seated studio model in a burgundy shirt"], ["20.2.png", "Genoa model campaign frame"], ["19.2.png", "Genoa model campaign frame"], ["18.1.png", "Genoa model campaign frame"], ["11.1.png", "Genoa model campaign frame"], ["10.1.png", "Genoa model campaign frame"], ["10-heda-model.png", "Heda model studio portrait"], ["5.5.png", "Genoa model campaign frame"], ["4.4.png", "Genoa model campaign frame"], ["3.3.png", "Genoa model campaign frame"], ["2.4.png", "Genoa model campaign frame"], ["8.1.png", "Genoa model campaign frame"], ["7.png", "Weekend Club model campaign design"], ["12.png", "Weekend Club group campaign frame"],
+    ].map(([file, alt]) => ({ src: galleryAssetSrc(file), alt })),
   },
   {
     number: "03",
