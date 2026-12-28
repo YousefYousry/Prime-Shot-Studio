@@ -61,9 +61,11 @@ export default function Home() {
           <p>A considered list of brands that trusted Prime to make their work sharper, clearer, and more memorable.</p>
         </div>
         <div className="brands-manifesto"><span>Selected client archive</span><i /><span>Built with intention</span></div>
-        <StaggerReveal className="brand-logo-grid">
-          {clientBrands.map((brand, index) => <div className={`brand-logo-card tone-${index + 1}`} key={brand.src}><div className="brand-card-inner"><img src={brand.src} alt={brand.alt} loading="lazy" decoding="async" /></div><span className="brand-card-index">0{index + 1}</span></div>)}
-        </StaggerReveal>
+        <div className="brand-marquee">
+          <div className="brand-marquee-track">
+            {[0, 1, 2, 3].map((copy) => clientBrands.map((brand) => <div className="brand-logo-card" key={`${copy}-${brand.src}`} aria-hidden={copy > 0}><img src={brand.src} alt={copy > 0 ? "" : brand.alt} decoding="async" /></div>))}
+          </div>
+        </div>
       </section>
 
       <section id="work" className="work-section section-pad gallery-section" aria-labelledby="gallery-title">
