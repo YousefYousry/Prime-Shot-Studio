@@ -73,6 +73,9 @@ export const galleryCategories: GalleryCategory[] = [
       { src: "/assets/social/molton-floor-cleaner-campaign.webp", alt: "Molton floor-cleaner social media campaign" },
       { src: "/assets/social/crown-wax-polish-campaign.webp", alt: "Crown wax shoe-polish social media campaign" },
       { src: "/assets/social/crown-self-shining-sponges-campaign.webp", alt: "Crown self-shining sponges social media campaign" },
+      { src: "/assets/social/veliaa-lavender-cream-ingredients.webp", alt: "Veliaa Care lavender moisturizing cream ingredients design" },
+      { src: "/assets/social/veliaa-big-day-care-box.webp", alt: "Veliaa Care gift box design for a complete care routine" },
+      { src: "/assets/social/veliaa-self-care-priority.webp", alt: "Veliaa Care self-care campaign featuring a mother and her children" },
     ],
   },
   {
